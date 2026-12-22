@@ -28,3 +28,8 @@ Thumbs.db
 venv/
 .env/
 env/
+
+# ── Bundled ffmpeg archives ──
+ffmpeg-8.0.1.tar
+ffmpeg-8.0.1/
+*.tar
